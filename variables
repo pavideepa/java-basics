@@ -1,1 +1,24 @@
+public static void main(String[] args) {
+		
+String n="Name:";
+String nn="Pavi";
+String f="Fname:";
+String fn="Ram";
+String q="Qualification:";
+String qn="B.tech AI&DS:";
+String a="Address:";
+String an="11a thirumalai nagar,trichy";
+String e="Experience:";
+String en="Fresher";
+String s="Skill:";
+String sn="Java,python";
+System.out.println(n+" "+nn);
+System.out.println(f+" "+fn);
+System.out.println(q+" "+qn);
+System.out.println(a+" "+an);
+System.out.println(e+" "+en);
+System.out.println(s+" "+sn);
+
+
+	}
 
